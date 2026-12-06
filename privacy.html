@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rutin – Gizlilik Politikası</title>
+<style>
+:root{--bg:#f2f3f7;--card:#fff;--text:#15171d;--muted:#6a6f7e;--accent:#0d9488;--border:#e1e4eb}
+@media (prefers-color-scheme:dark){:root{--bg:#0f1116;--card:#181b22;--text:#eceef3;--muted:#9298a8;--accent:#2dd4bf;--border:#2a2f3a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:24px 16px 48px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:18px;padding:22px 20px}
+h1{font-size:24px;margin:0 0 4px}
+h2{font-size:17px;margin:22px 0 6px}
+p,li{margin:6px 0}
+.muted{color:var(--muted);font-size:14px}
+nav{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 16px}
+nav button{border:1px solid var(--border);background:var(--card);color:var(--text);border-radius:999px;padding:6px 12px;font:inherit;font-size:14px;cursor:pointer}
+nav button.on{background:var(--accent);border-color:var(--accent);color:#fff}
+[data-l]{display:none}
+[data-l].on{display:block}
+</style>
+</head>
+<body>
+<main>
+<nav id="langs"></nav>
+<div class="card">
+
+<section data-l="tr">
+<h1>Gizlilik Politikası</h1>
+<p class="muted">Rutin: Alışkanlık Takibi · Turquoise Studio Apps · Son güncelleme: 6 Aralık 2026</p>
+<p>Rutin, alışkanlıklarınızı planlamanızı ve takip etmenizi sağlayan bir uygulamadır. Kişisel verilerinizi toplamaz, satmaz ve hiçbir sunucuya göndermez. Uygulamanın internet izni yoktur.</p>
+<h2>Saklanan veriler</h2>
+<ul>
+<li>Alışkanlıklarınız, günlük kayıtlarınız, notlarınız ve ayarlarınız yalnızca kendi cihazınızda, uygulamanın kendi dosyasında saklanır.</li>
+<li>Uygulamada hesap, reklam, analiz ya da takip aracı yoktur.</li>
+<li>Android'in kendi cihaz yedeklemesi açıksa, bu veriler Android tarafından Google hesabınızın yedeğine dahil edilebilir. Bunu Android ayarlarından yönetirsiniz.</li>
+</ul>
+<h2>İzinler</h2>
+<ul>
+<li><b>Bildirimler:</b> Kurduğunuz hatırlatıcıları ve akşam özetini göstermek için.</li>
+<li><b>Alarmlar ve hatırlatıcılar:</b> Hatırlatıcıların tam zamanında gelmesi için.</li>
+<li><b>Açılışta başlatma:</b> Telefon yeniden başlatıldığında hatırlatıcıları yeniden kurmak için.</li>
+</ul>
+<h2>Yedek ve dışa aktarma</h2>
+<p>"Yedekle" ve "CSV olarak dışa aktar" ile oluşturulan dosyalar, sizin seçtiğiniz konuma kaydedilir. Uygulama bu dosyaları başka bir yere göndermez.</p>
+<h2>Verilerin silinmesi</h2>
+<p>Ayarlar → "Tüm verileri sil" ile her şeyi istediğiniz zaman silebilirsiniz. Uygulamayı kaldırdığınızda tüm veriler cihazınızdan silinir.</p>
+<h2>Çocuklar</h2>
+<p>Uygulama çocuklardan bilerek kişisel veri toplamaz.</p>
+<h2>İletişim</h2>
+<p>Sorularınızı Google Play'deki uygulama sayfasında bulunan geliştirici e-posta adresine gönderebilirsiniz.</p>
+</section>
+
+<section data-l="en">
+<h1>Privacy Policy</h1>
+<p class="muted">Rutin: Alışkanlık Takibi · Turquoise Studio Apps · Last updated: 6 December 2026</p>
+<p>Rutin is an app for planning and tracking your habits. It does not collect, sell or send your personal data to any server. The app has no internet permission.</p>
+<h2>Data stored</h2>
+<ul>
+<li>Your habits, daily records, notes and settings are stored only on your device, in the app's own file.</li>
+<li>The app has no account, ads, analytics or tracking tools.</li>
+<li>If Android's own device backup is turned on, Android may include this data in your Google account backup. You manage this in Android settings.</li>
+</ul>
+<h2>Permissions</h2>
+<ul>
+<li><b>Notifications:</b> to show the reminders you set and the evening summary.</li>
+<li><b>Alarms &amp; reminders:</b> so reminders arrive on time.</li>
+<li><b>Run at startup:</b> to set reminders again after the phone restarts.</li>
+</ul>
+<h2>Backup and export</h2>
+<p>Files created with "Back up" and "Export as CSV" are saved to the location you choose. The app does not send them anywhere else.</p>
+<h2>Deleting data</h2>
+<p>You can delete everything at any time in Settings → "Delete all data" ("Tüm verileri sil"). Uninstalling the app removes all data from your device.</p>
+<h2>Children</h2>
+<p>The app does not knowingly collect personal data from children.</p>
+<h2>Contact</h2>
+<p>Send questions to the developer email address shown on the app's Google Play page.</p>
+</section>
+
+</div>
+</main>
+<script>
+const L={tr:'Türkçe',en:'English'};
+const nav=document.getElementById('langs');
+function show(l){
+  document.querySelectorAll('[data-l]').forEach(s=>s.classList.toggle('on',s.dataset.l===l));
+  nav.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.k===l));
+  document.documentElement.lang=l;document.title=document.querySelector(`[data-l="${l}"] h1`).textContent;
+}
+Object.entries(L).forEach(([k,v])=>{const b=document.createElement('button');b.textContent=v;b.dataset.k=k;b.onclick=()=>{show(k);history.replaceState(null,'','#'+k)};nav.appendChild(b)});
+const want=(location.hash.slice(1)||'').toLowerCase();
+const pick=L[want]?want:((navigator.languages||[navigator.language||'en']).map(x=>String(x).slice(0,2).toLowerCase()).find(x=>L[x])||'en');
+show(pick);
+addEventListener('hashchange',()=>{const h=location.hash.slice(1).toLowerCase();if(L[h])show(h)});
+</script>
+</body>
+</html>
